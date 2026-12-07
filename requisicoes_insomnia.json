@@ -1,0 +1,384 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: My first collection
+meta:
+  id: wrk_a8d418b2003f436d986cac2eaba92104
+  created: 1794250174659
+  modified: 1794250174659
+  description: ""
+collection:
+  - name: Usuários
+    meta:
+      id: fld_f4ba014f7f384ca0a8f62e5ad602b15d
+      created: 1796066963532
+      modified: 1796066963532
+      sortKey: -1796066963532
+      description: ""
+    children:
+      - url: http://localhost:8081/usuarios
+        name: Cadastrar usuário
+        meta:
+          id: req_fc1546857b2d49189366a282ba915435
+          created: 1796067092322
+          modified: 1796323923616
+          isPrivate: false
+          description: ""
+          sortKey: -1796067092322
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "nome": "Teste",
+              "email": "teste@email.com",
+              "senha": "123"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/usuarios
+        name: Listar usuários
+        meta:
+          id: req_4040d9a25da948d3baa90f6499869c3e
+          created: 1796067359355
+          modified: 1796067428862
+          isPrivate: false
+          description: ""
+          sortKey: -1796067359355
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/usuarios/2
+        name: Buscar usuário por ID
+        meta:
+          id: req_37b4621cc36243a2b31ad2b63ac01e3a
+          created: 1796067461827
+          modified: 1796067643425
+          isPrivate: false
+          description: ""
+          sortKey: -1796067461827
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/usuarios/2
+        name: Atualizar usuário
+        meta:
+          id: req_7664f04f4a0b451a8128a793f1944090
+          created: 1796067696255
+          modified: 1796067832685
+          isPrivate: false
+          description: ""
+          sortKey: -1796067696255
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "nome": "João Silva Atualizado",
+              "email": "joao.atualizado@email.com",
+              "senha": "654321"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/usuarios/2
+        name: Excluir usuário
+        meta:
+          id: req_273557ed06924609a0c08fc352dfbec8
+          created: 1796067868737
+          modified: 1796067884369
+          isPrivate: false
+          description: ""
+          sortKey: -1796067868737
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Categorias
+    meta:
+      id: fld_6f9ce150cd714a13ae2c0d0bf5e992e5
+      created: 1796067951356
+      modified: 1796067951356
+      sortKey: -1796067951356
+      description: ""
+    children:
+      - url: http://localhost:8081/categorias
+        name: Cadastrar categoria
+        meta:
+          id: req_b656b1b391b84fb998ca1ce23e210b2a
+          created: 1796067968519
+          modified: 1796324055938
+          isPrivate: false
+          description: ""
+          sortKey: -1796067968519
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "nome": "",
+              "descricao": "Gastos com alimentação",
+              "tipo": "DESPESA"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/categorias
+        name: Listar categorias
+        meta:
+          id: req_e3015ae44e804199b4bcabec01afe03e
+          created: 1796068037231
+          modified: 1796068265466
+          isPrivate: false
+          description: ""
+          sortKey: -1796068037231
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/categorias/2
+        name: Buscar categoria por ID
+        meta:
+          id: req_1e50682aa93344ef9eeb0f0448c32722
+          created: 1796068089931
+          modified: 1796068190010
+          isPrivate: false
+          description: ""
+          sortKey: -1796068089931
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/categorias/2
+        name: Atualizar categoria
+        meta:
+          id: req_d1e47759889940f38a819b168ed8f217
+          created: 1796068131272
+          modified: 1796068169912
+          isPrivate: false
+          description: ""
+          sortKey: -1796068131272
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "nome": "Moradia",
+              "descricao": "Despesas com aluguel e moradia",
+              "tipo": "DESPESA"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/categorias/2
+        name: Excluir categoria
+        meta:
+          id: req_90434f590e0b4dc5a10e1c5b40bb4bc3
+          created: 1796068221219
+          modified: 1796068231271
+          isPrivate: false
+          description: ""
+          sortKey: -1796068221219
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Lançamentos
+    meta:
+      id: fld_a9bd170072ed4064a3bd0dac2b3d4661
+      created: 1796321246009
+      modified: 1796321246009
+      sortKey: -1796321246009
+      description: ""
+    children:
+      - url: http://localhost:8081/lancamentos
+        name: Cadastrar lançamento
+        meta:
+          id: req_8142f7ec280b45a9ae8f08859b0a0ad6
+          created: 1796321261478
+          modified: 1796323522725
+          isPrivate: false
+          description: ""
+          sortKey: -1796321261478
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "descricao": "",
+              "valor": 50,
+              "data": "2026-12-03",
+              "tipo": "DESPESA"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/lancamentos
+        name: Listar lançamentos
+        meta:
+          id: req_7c3902c4872d4d3980259d64956d718d
+          created: 1796321487780
+          modified: 1796321509619
+          isPrivate: false
+          description: ""
+          sortKey: -1796321487780
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/lancamentos/2
+        name: Buscar lançamento por ID
+        meta:
+          id: req_1779676fe3fd45adb0efcda4045a011d
+          created: 1796321575190
+          modified: 1796321598633
+          isPrivate: false
+          description: ""
+          sortKey: -1796321575190
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/lancamentos/2
+        name: Atualizar lançamento
+        meta:
+          id: req_b8cbeae4b55b4753b7b0cb35de15b547
+          created: 1796321615938
+          modified: 1796321637676
+          isPrivate: false
+          description: ""
+          sortKey: -1796321615938
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "descricao": "Conta de internet atualizada",
+              "valor": 150.00,
+              "data": "2026-12-03",
+              "tipo": "DESPESA"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/lancamentos/2
+        name: Excluir lançamento
+        meta:
+          id: req_ffb4fb0e0da34d438d647c95a33ae9c9
+          created: 1796321680317
+          modified: 1796321712852
+          isPrivate: false
+          description: ""
+          sortKey: -1796321680317
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_fc792226b464ed6148a1eeb51ef42a19380bc351
+    created: 1794250174667
+    modified: 1794250174667
+environments:
+  name: Base Environment
+  meta:
+    id: env_fc792226b464ed6148a1eeb51ef42a19380bc351
+    created: 1794250174664
+    modified: 1794250174664
+    isPrivate: false
